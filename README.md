@@ -56,7 +56,7 @@ worked on; please raise them at the maintained repository.
 
 ## Credits
 
-Original authors: naveed92 (Light), ZeroVash, vokes and nitrox, with contributions from manveersk,
+Original authors: naveed92, ZeroVash, vokes and nitrox, with contributions from manveersk,
 PranjalBisht, owaiskidd and HamzaS1412. Later work is credited in the repositories listed above.
 
 ## Disclaimer

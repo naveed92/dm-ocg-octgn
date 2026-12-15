@@ -34,10 +34,11 @@ to OCTGN and only one can be installed at a time.
 
 - **Current plugin:** the maintained repository links its image packs from the game's page in
   OCTGN.
-- **Sets DM-01 to DM-39 (2016 pack):** 3,196 images in
-  [naveed92/dm-octgn-images](https://github.com/naveed92/dm-octgn-images). The folder
-  `DM-39 Full Image Pack` is laid out the way OCTGN expects: copy the folder named after the game
-  id into `ImageDatabase` in your OCTGN data folder.
+- **Sets DM-01 to DM-39 (2016 pack):** 3,196 images in one file,
+  [DuelMasters-DM01-DM39-images.o8c](https://github.com/naveed92/dm-ocg-octgn/releases/download/image-pack-dm01-dm39/DuelMasters-DM01-DM39-images.o8c)
+  (174 MB). In Games Manager choose **Add Image Packs** and pick the file. The pack is foldered
+  for version 1.0.4.7, the version in this repository; details are on the
+  [release page](https://github.com/naveed92/dm-ocg-octgn/releases/tag/image-pack-dm01-dm39).
 
 ## What is in this repository
 
